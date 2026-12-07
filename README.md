@@ -1,5 +1,10 @@
 # hax-schema
 
+[![Project Status: Active – The project has reached a stable, usable state and is being actively developed.](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![validate](https://github.com/haxtheweb/hax-schema/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/haxtheweb/hax-schema/actions/workflows/validate.yml?query=branch%3Amain)
+[![Published on npm](https://img.shields.io/npm/v/@haxtheweb/hax-schema?style=flat)](https://www.npmjs.com/package/@haxtheweb/hax-schema)
+[![License](https://img.shields.io/github/license/haxtheweb/hax-schema)](https://github.com/haxtheweb/hax-schema/blob/main/LICENSE)
+
 📖 **[Browse the rendered docs](https://haxtheweb.github.io/hax-schema/)**
 
 ## Onboarding
